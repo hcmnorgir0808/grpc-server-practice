@@ -1,3 +1,8 @@
 spring:
   application:
     name: grpc-server-practice
+
+grpc:
+  server:
+    port: 9090
+    reflection-service-enabled: true
